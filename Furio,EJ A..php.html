@@ -1,0 +1,28 @@
+<?php
+// Activity #3 - Grade Evaluator
+// Name: Furio
+// CYS: BSIS-2A
+
+$furio_average = 80;
+
+if ($furio_average >=74.5) {
+    $remarks = "Passed";
+} else {
+    $remarks = "Failed";
+}
+
+if ($furio_average >= 90) {
+    $letter_grade = "A";
+} elseif ($furio_average >= 80) {
+    $letter_grade = "B";
+} elseif ($furio_average >= 70) {
+    $letter_grade = "C";
+} elseif ($furio_average >= 60) {
+    $letter_grade = "D";
+} else {
+    $letter_grade = "F";
+}
+
+echo "Furio's Average Grade: " . $furio_average . "<br>";
+echo "Remarks: " . $remarks . "<br>";
+echo "Letter Grade: " . $letter_grade;
